@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "CommonJS",
+    "lib": ["ESNext"],
+    "checkJs": true,
+    "types": ["google-apps-script"]
+  },
+  "exclude": ["node_modules"]
+}
